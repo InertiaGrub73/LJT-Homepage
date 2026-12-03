@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-# Junteng Liu
-
 First-year PhD candidate, HKUST NLP Group. Research focuses on natural language processing and machine learning.
 
 ## Education
