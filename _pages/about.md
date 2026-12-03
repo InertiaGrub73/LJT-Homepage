@@ -29,9 +29,9 @@ Research focuses: natural language processing and machine learning.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–present.
-- **Research Intern**, Tencent WXG, June 2024–September 2024; advisor: Zifei Shan.
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023; advisor: Professor Yu Cheng.
+- **Research Intern**, MINIMAX (AI/technology company), February 2025–present.
+- **Research Intern**, Tencent WXG (a division of Tencent), June 2024–September 2024; advisor: Zifei Shan.
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023–December 2023; advisor: Professor Yu Cheng.
 - **Ph.D. researcher**, HKUST NLP Group, 2024–present; supervisor: Professor Junxian He.
 
 ## Skills and Research Interests

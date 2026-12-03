@@ -18,9 +18,9 @@ First-year PhD candidate, HKUST NLP Group. Research focuses on natural language 
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–present.
-- **Research Intern**, Tencent WXG, June 2024–September 2024. Advisor: Zifei Shan.
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023. Advisor: Professor Yu Cheng.
+- **Research Intern**, MINIMAX (AI/technology company), February 2025–present.
+- **Research Intern**, Tencent WXG (a division of Tencent), June 2024–September 2024. Advisor: Zifei Shan.
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023–December 2023. Advisor: Professor Yu Cheng.
 - **Ph.D. researcher**, HKUST NLP Group, 2024–present. Supervisor: Professor Junxian He.
 
 ## Honors
