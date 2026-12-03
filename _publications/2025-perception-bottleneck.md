@@ -1,0 +1,13 @@
+---
+title: "On the Perception Bottleneck of VLMs for Chart Understanding"
+collection: publications
+category: arxiv
+permalink: /publications/perception-bottleneck-vlms-charts/
+date: 2025
+venue: "arXiv"
+citation: 'Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He (2025). &quot;On the Perception Bottleneck of VLMs for Chart Understanding.&quot; arXiv.'
+---
+
+- **Authors:** Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
+- **Junteng Liu role:** First author.
+- **Venue and year:** arXiv, 2025.
